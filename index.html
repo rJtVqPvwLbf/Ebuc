@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>?ereh egrahc ni uoy era nehw ecniS</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #000000;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      font-family: 'Courier New', Courier, monospace;
+      font-weight: bold;
+    }
+
+    .cube {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      /* 6 рядов: 5 старых + 1 новый */
+      grid-template-rows: repeat(6, 1fr);
+      gap: 0;
+      width: min(80vmin, 500px);
+      height: min(96vmin, 600px);
+      background-color: #000000;
+    }
+
+    .letter {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: clamp(2rem, 10vmin, 5rem);
+      color: #000000;
+      background-color: #000000;
+      line-height: 1;
+      text-align: center;
+      /* Выделение разрешено */
+      user-select: auto;
+      -webkit-user-select: auto;
+    }
+
+    /* Цвет выделения — тоже чёрный, чтобы не «проявлять» буквы */
+    .letter::selection {
+      background: #000000;
+      color: #000000;
+    }
+
+    .letter {
+      -webkit-text-fill-color: #000000;
+      -webkit-text-stroke: 0px #000000;
+    }
+
+    @media (max-width: 600px) {
+      .cube {
+        width: 90vmin;
+        height: 108vmin;
+      }
+      .letter {
+        font-size: 12vmin;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="cube" aria-hidden="true">
+    <!-- Строка 1 -->
+    <div class="letter">a</div>
+    <div class="letter">z</div>
+    <div class="letter">m</div>
+    <div class="letter">b</div>
+    <div class="letter">q</div>
+    <!-- Строка 2 -->
+    <div class="letter">y</div>
+    <div class="letter">c</div>
+    <div class="letter">x</div>
+    <div class="letter">d</div>
+    <div class="letter">w</div>
+    <!-- Строка 3 -->
+    <div class="letter">e</div>
+    <div class="letter">v</div>
+    <div class="letter">f</div>
+    <div class="letter">u</div>
+    <div class="letter">g</div>
+    <!-- Строка 4 -->
+    <div class="letter">t</div>
+    <div class="letter">h</div>
+    <div class="letter">s</div>
+    <div class="letter">i</div>
+    <div class="letter">r</div>
+    <!-- Строка 5 -->
+    <div class="letter">j</div>
+    <div class="letter">p</div>
+    <div class="letter">k</div>
+    <div class="letter">o</div>
+    <div class="letter">l</div>
+    <!-- Строка 6 -->
+    <div class="letter">n</div>
+    <div class="letter">.</div>
+    <div class="letter">:</div>
+    <div class="letter">/</div>
+    <div class="letter">?</div>
+  </div>
+</body>
+</html>
